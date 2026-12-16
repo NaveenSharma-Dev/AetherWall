@@ -4,6 +4,8 @@
 
 AetherWall is a Windows desktop app for managing animated video wallpapers across one or more monitors.
 
+Visit the [AetherWall website](https://naveensharma-dev.github.io/AetherWall/) for an overview, screenshots, and download links.
+
 ## Screenshots
 
 ### Home
